@@ -7,6 +7,8 @@ The node status consists of three properties:
 * **fill**: the color of the status icon (red, green, yellow, blue or grey).
 * **shape**: the shape of the status icon (ring or dot).
 
-The following animation shows how to display an error in the blockly node status:
+The following animation shows how to display an error in the blockly node's status:
 
 ![blockly_status](https://user-images.githubusercontent.com/14224149/44117917-ebb216a2-a014-11e8-9877-b93efe60a0b8.gif)
+
+The status will remain unchanged, until a new status is displayed or the flow is redeployed.
