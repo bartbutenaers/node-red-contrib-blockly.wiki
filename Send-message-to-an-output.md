@@ -22,6 +22,4 @@ In the first example above, the input message (msg) will be forwarded to the out
 
   ![blockly_send_updated](https://user-images.githubusercontent.com/14224149/44119484-ad6774aa-a019-11e8-9748-1148022102ff.gif)
 
-* A new output message will be created from scratch.  The following animation shows how to create a new output message with a '_payload_' field (with value '_myPayload_') and a '_topic_' field (with value '_myTopic_'):
-
-  ![blockly_send_new](https://user-images.githubusercontent.com/14224149/44119755-6b2da702-a01a-11e8-9266-eea8b5dbbb54.gif)
+* A new output message will be created from scratch.  An animation to explain this can be found .
