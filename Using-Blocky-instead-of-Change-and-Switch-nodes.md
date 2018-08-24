@@ -1,5 +1,5 @@
 The standard change and switch nodes are very useful for changing a Node-RED message to something else without having to learn or use any coding
 e.g
-![gif](https://user-images.githubusercontent.com/2357428/44607002-e7519400-a7e6-11e8-9ff3-ced43b92e1df.gif)
+![gif2](https://user-images.githubusercontent.com/2357428/44607181-6cd54400-a7e7-11e8-8bfb-4037d345bf17.gif)
 
  
