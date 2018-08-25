@@ -4,7 +4,7 @@ In the most simple case, a list is needed where all items have the **same value*
 
 ![blockly_list_repeat](https://user-images.githubusercontent.com/14224149/44193593-b365d700-a133-11e8-8885-13fa932376e0.gif)
 
-Another case is a list that contains a known number of **fixed **items.  The following animation shows how to create a list with four items '_value 1_', '_value 2_', '_value 3_' and '_value 4_':
+Another case is a list that contains a known number of **fixed** items.  The following animation shows how to create a list with four items '_value 1_', '_value 2_', '_value 3_' and '_value 4_':
 
 ![blockly_list_empty](https://user-images.githubusercontent.com/14224149/44193284-9f6da580-a132-11e8-9716-1d39f989829f.gif)
 
