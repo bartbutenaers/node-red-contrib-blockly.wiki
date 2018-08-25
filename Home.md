@@ -1,6 +1,6 @@
 # Welcome to the node-red-contrib-blockly wiki
 
-The Blockly node allows you to make your custom function node using drag and drop Google Blockly blocks instead of having to write in Javascript.
+The Blockly node allows you to make your custom function node using drag and drop Google Blockly blocks instead of having to write code in Javascript.
 
 ![image](https://user-images.githubusercontent.com/2357428/44599840-7e125680-a7cf-11e8-88ba-a07949c6505a.png)
 
