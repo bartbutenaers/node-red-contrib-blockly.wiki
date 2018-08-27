@@ -2,7 +2,7 @@ It can be installed via the Node-RED menu by selecting Manage palette
 
 ![image](https://user-images.githubusercontent.com/2357428/44666708-e56b1900-aa10-11e8-9195-8339249e0303.png)
 
-Click on the install tab,
+Click on the install tab
 
 ![image](https://user-images.githubusercontent.com/2357428/44666817-282cf100-aa11-11e8-8774-770f54e9bd09.png)
 
