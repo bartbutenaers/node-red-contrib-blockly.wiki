@@ -8,6 +8,7 @@ To assist you in learning the Blockly integration for Node-RED, a number of exam
 
 Beginners  | Intermediate | Advanced |
  ------------ | :-----------: | -----------: |
-[Add Text to Message](https://github.com/bartbutenaers/node-red-contrib-blockly/wiki/Example:-Add-Text-to-a-message)     |   **Cell**    |         Cell |
+[Hello World](https://github.com/bartbutenaers/node-red-contrib-blockly/wiki/Hello-World)  |
+[Add Text to Message](https://github.com/bartbutenaers/node-red-contrib-blockly/wiki/Example:-Add-Text-to-a-message)  |         Cell |
 Content       |   **Cell**    |         Cell |
 
