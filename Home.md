@@ -2,7 +2,7 @@
 
 This node allows you to make your custom function node using drag and drop Google Blockly blocks instead of having to write code in Javascript or JSONata.
 
-Follow [this](https://github.com/bartbutenaers/node-red-contrib-blockly/wiki/Installing) to install the node into your palette.
+Follow [these](https://github.com/bartbutenaers/node-red-contrib-blockly/wiki/Installing) instructions to install the node into your palette.
 
 To assist you in learning the Blockly integration for Node-RED, a number of examples have been provided.
 
