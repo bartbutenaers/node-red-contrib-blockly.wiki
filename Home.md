@@ -6,10 +6,8 @@ The Blockly node allows you to make your custom function node using drag and dro
 
 To assist you in learning the Blockly integration for Node-RED, a number of examples have been provided.
 
-First Header  | Second Header | Third Header |
+Beginners  | Intermediate | Advanced |
  ------------ | :-----------: | -----------: |
-Content       |          *Long Cell*        ||
+Content       |   **Cell**    |         Cell |
 Content       |   **Cell**    |         Cell |
 
-New section   |     More      |         Data |
-And more      | With an escaped '\|'         ||
