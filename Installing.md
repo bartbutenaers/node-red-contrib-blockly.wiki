@@ -8,7 +8,7 @@ Click on the install tab,
 
 Type blockly into the search modules box
 
-![image](https://user-images.githubusercontent.com/2357428/44667093-c620bb80-aa11-11e8-8198-6bd25407b9b5.png
+![image](https://user-images.githubusercontent.com/2357428/44667093-c620bb80-aa11-11e8-8198-6bd25407b9b5.png)
 
 Select node-red-contrib-blockly and then click install and wait.
 
