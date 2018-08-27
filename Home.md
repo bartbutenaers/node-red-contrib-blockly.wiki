@@ -9,5 +9,6 @@ To assist you in learning the Blockly integration for Node-RED, a number of exam
 Beginners  | Intermediate | Advanced |
  ------------ | :-----------: | -----------: |
 [Hello World](https://github.com/bartbutenaers/node-red-contrib-blockly/wiki/Hello-World)  | [Create a list of items](https://github.com/bartbutenaers/node-red-contrib-blockly/wiki/Create-a-list-of-items)  | [Cleanup when node is closed](https://github.com/bartbutenaers/node-red-contrib-blockly/wiki/Cleanup-when-node-is-closed)
-[Add Text to Message](https://github.com/bartbutenaers/node-red-contrib-blockly/wiki/Example:-Add-Text-to-a-message)  |             | [Clone message](https://github.com/bartbutenaers/node-red-contrib-blockly/wiki/Clone-messages) | ...    ...     |    ...      |     ...
+[Add Text to Message](https://github.com/bartbutenaers/node-red-contrib-blockly/wiki/Example:-Add-Text-to-a-message)  |             | [Clone message](https://github.com/bartbutenaers/node-red-contrib-blockly/wiki/Clone-messages) 
+   ...     |    ...      |     ...
 
