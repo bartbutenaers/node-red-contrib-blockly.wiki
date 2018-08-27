@@ -6,4 +6,4 @@ This example shows how the text "The current timestamp is: " can be added in fro
 
 ![image](https://user-images.githubusercontent.com/2357428/44599840-7e125680-a7cf-11e8-88ba-a07949c6505a.png)
 
-![image](https://user-images.githubusercontent.com/2357428/44599752-3b507e80-a7cf-11e8-885b-a41681bc1802.png)
+![image](https://user-images.githubusercontent.com/2357428/44666473-670e7700-aa10-11e8-821e-1201279602fa.png)
