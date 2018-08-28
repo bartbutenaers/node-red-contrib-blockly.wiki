@@ -12,5 +12,5 @@ Beginners  | Intermediate | Advanced |
 [Add Text to Message](Add-Text-to-a-message)  | [Send a message to an output](Send-message-to-an-output) | [Clone message](Clone-messages) 
   [Creating and Using Variables](Creating-and-using-variables)     |    [Searching or removing items in a list](Searching-or-removing-items-in-a-list)     |    [Create an (Javascript) object](Create-an-(Javascript)-object)
 [Execute actions based on conditions](Execute-actions-based-on-conditions) |  [Send message to an output](Send-message-to-an-output)  | [Object to JSON string and back-...](Object-to-JSON-string-and-back-...)
- [Show a status text on the node](Show-a-status-text-on-the-node) | ...  |   [Exit blockly processing](Exit-blockly-processing)
+ [Show a status text on the node](Show-a-status-text-on-the-node) | [Store data in Node-Red memory](Store-data-in-Node-Red-memory)  |   [Exit blockly processing](Exit-blockly-processing)
   ...  |  ...  |  ...
