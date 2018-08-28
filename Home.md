@@ -17,4 +17,4 @@ Beginners  | Intermediate | Advanced |
 
 Beginners  | Intermediate | Advanced |
  ------------ | :-----------: | -----------: |
-:  [Hello World](Hello-World)   :   [Add Text to Message](Add-Text-to-a-message) | [Create a list of items](Create-a-list-of-items)  |  [Clean up when node closed](Cleanup-when-node-is-closed)
+<  [Hello World](Hello-World)   ><   [Add Text to Message](Add-Text-to-a-message)  > | [Create a list of items](Create-a-list-of-items)  |  [Clean up when node closed](Cleanup-when-node-is-closed)
