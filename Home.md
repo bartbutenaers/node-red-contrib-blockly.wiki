@@ -15,23 +15,3 @@ Beginners  | Intermediate | Advanced |
  [Show a status text on the node](Show-a-status-text-on-the-node) | [Store data in Node-Red memory](Store-data-in-Node-Red-memory)  |   [Exit blockly processing](Exit-blockly-processing)
   ...  |  ...  |  [Write a text to the Node-RED log](Write-a-text-to-the-Node-RED-log)
 
-Beginners
-* [Hello World](Hello-World) 
-* [Add Text to Message](Add-Text-to-a-message) 
-* [Creating and Using Variables](Creating-and-using-variables) 
-* [Execute actions based on conditions](Execute-actions-based-on-conditions) 
-* [Show a status text on the node](Show-a-status-text-on-the-node)
-
-Intermediate
-* [Create a list of items](Create-a-list-of-items)
-* [Send a message to an output](Send-message-to-an-output) 
-* [Searching or removing items in a list](Searching-or-removing-items-in-a-list)  
-* [Send message to an output](Send-message-to-an-output)
-* [Store data in Node-Red memory](Store-data-in-Node-Red-memory)
-* 
-* 
-* 
-* 
-* 
-* 
-* 
