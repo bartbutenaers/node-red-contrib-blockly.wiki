@@ -18,6 +18,6 @@ Beginners  | Intermediate | Advanced |
 Beginners
 * [Hello World](Hello-World) 
 * [Add Text to Message](Add-Text-to-a-message) 
-[Creating and Using Variables](Creating-and-using-variables) 
-[Execute actions based on conditions](Execute-actions-based-on-conditions) 
-[Show a status text on the node](Show-a-status-text-on-the-node)
+* [Creating and Using Variables](Creating-and-using-variables) 
+* [Execute actions based on conditions](Execute-actions-based-on-conditions) 
+* [Show a status text on the node](Show-a-status-text-on-the-node)
