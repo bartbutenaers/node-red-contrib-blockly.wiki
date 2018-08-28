@@ -15,6 +15,3 @@ Beginners  | Intermediate | Advanced |
  [Show a status text on the node](Show-a-status-text-on-the-node) | [Store data in Node-Red memory](Store-data-in-Node-Red-memory)  |   [Exit blockly processing](Exit-blockly-processing)
   ...  |  ...  |  [Write a text to the Node-RED log](Write-a-text-to-the-Node-RED-log)
 
-Beginners  | Intermediate | Advanced |
- ------------ | :-----------: | -----------: |
-<[Hello World](Hello-World)><[Add Text to Message](Add-Text-to-a-message)> | [Create a list of items](Create-a-list-of-items)  |  [Clean up when node closed](Cleanup-when-node-is-closed)
