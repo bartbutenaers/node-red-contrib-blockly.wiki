@@ -13,3 +13,4 @@ Beginners  | Intermediate | Advanced |
   [Creating and Using Variables](Creating-and-using-variables)     |    ...      |    [Create an (Javascript) object](Create-an-(Javascript)-object)
 [Execute actions based on conditions](Execute-actions-based-on-conditions) |  ...  | ...
  [Show a status text on the node](Show-a-status-text-on-the-node) | ...  |   [Exit blockly processing](Exit-blockly-processing)
+  ...  |  ...  | [Object to JSON string and back-...](Object-to-JSON-string-and-back-...)
