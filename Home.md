@@ -8,7 +8,7 @@ To assist you in learning the Blockly integration for Node-RED, a number of exam
 
 Beginners  | Intermediate | Advanced |
  ------------ | :-----------: | -----------: |
-[Hello World](Hello-World)  | [Create a list of items](Create-a-list-of-items)  | C
+[Hello World](Hello-World)  | [Create a list of items](Create-a-list-of-items)  | [Clean up when node closed](Cleanup-when-node-is-closed)
 [Add Text to Message](Add-Text-to-a-message)  | [Send a message to an output](Send-message-to-an-output) | [Clone message](Clone-messages) 
   [Creating and Using Variables](Creating-and-using-variables)     |    [Searching or removing items in a list](Searching-or-removing-items-in-a-list)     |    [Create an (Javascript) object](Create-an-(Javascript)-object)
 [Execute actions based on conditions](Execute-actions-based-on-conditions) |  [Send message to an output](Send-message-to-an-output)  | [Object to JSON string and back-...](Object-to-JSON-string-and-back-...)
@@ -17,4 +17,4 @@ Beginners  | Intermediate | Advanced |
 
 Beginners  | Intermediate | Advanced |
  ------------ | :-----------: | -----------: |
-[Hello World](Hello-World)  :  [Add Text to Message](Add-Text-to-a-message) | [Create a list of items](Create-a-list-of-items)  |  [Create a list of items](Create-a-list-of-items) 
+:  [Hello World](Hello-World)   :   [Add Text to Message](Add-Text-to-a-message) | [Create a list of items](Create-a-list-of-items)  |  [Clean up when node closed](Cleanup-when-node-is-closed)
