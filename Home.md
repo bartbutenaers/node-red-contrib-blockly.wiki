@@ -14,3 +14,8 @@ Beginners  | Intermediate | Advanced |
 [Execute actions based on conditions](Execute-actions-based-on-conditions) |  [Send message to an output](Send-message-to-an-output)  | [Object to JSON string and back-...](Object-to-JSON-string-and-back-...)
  [Show a status text on the node](Show-a-status-text-on-the-node) | [Store data in Node-Red memory](Store-data-in-Node-Red-memory)  |   [Exit blockly processing](Exit-blockly-processing)
   ...  |  ...  |  [Write a text to the Node-RED log](Write-a-text-to-the-Node-RED-log)
+
+Beginners  | Intermediate | Advanced |
+ ------------ | :-----------: | -----------: |
+* Item 1  |  *  Item 1  |
+* Item 2  |  *  Item 2  |
