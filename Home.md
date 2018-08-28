@@ -8,10 +8,13 @@ To assist you in learning the Blockly integration for Node-RED, a number of exam
 
 Beginners  | Intermediate | Advanced |
  ------------ | :-----------: | -----------: |
-[Hello World](Hello-World)  | [Create a list of items](Create-a-list-of-items)  | [Cleanup when node is closed](Cleanup-when-node-is-closed)
+[Hello World](Hello-World)  | [Create a list of items](Create-a-list-of-items)  | C
 [Add Text to Message](Add-Text-to-a-message)  | [Send a message to an output](Send-message-to-an-output) | [Clone message](Clone-messages) 
   [Creating and Using Variables](Creating-and-using-variables)     |    [Searching or removing items in a list](Searching-or-removing-items-in-a-list)     |    [Create an (Javascript) object](Create-an-(Javascript)-object)
 [Execute actions based on conditions](Execute-actions-based-on-conditions) |  [Send message to an output](Send-message-to-an-output)  | [Object to JSON string and back-...](Object-to-JSON-string-and-back-...)
  [Show a status text on the node](Show-a-status-text-on-the-node) | [Store data in Node-Red memory](Store-data-in-Node-Red-memory)  |   [Exit blockly processing](Exit-blockly-processing)
   ...  |  ...  |  [Write a text to the Node-RED log](Write-a-text-to-the-Node-RED-log)
 
+Beginners  | Intermediate | Advanced |
+ ------------ | :-----------: | -----------: |
+[Hello World](Hello-World)  :  [Add Text to Message](Add-Text-to-a-message) | [Create a list of items](Create-a-list-of-items)  |  [Create a list of items](Create-a-list-of-items) 
