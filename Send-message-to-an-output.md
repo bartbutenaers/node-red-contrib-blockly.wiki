@@ -1,5 +1,11 @@
 A message can be send to the blockly node's output port.  That message will travel along wires in the flow to other nodes.
 
+**CAUTION:** take into account the Node-RED guidelines about sending messages.
+1. Try to store your information in the ***original input message (ms)*** , instead of creating every time a new empty message object from scratch.  By *appending* your information to the existing input message, you won't loose the original information from that input message.  That information (e.g. topic, http response, ...) might be necessary for the next part of the flow.
+1. When ***sending messages in a loop***, the previous rule is not valid.  Resending the same messages might result in strange behaviour, since the next part of the flow might change the information in that same message multiple times.  As a result it is better - inside a loop - to ***clone*** the input message every time (or create a new empty message).  As soon as you try to send messages inside a loop, a warning icon will be displayed:
+
+   ![image](https://user-images.githubusercontent.com/14224149/45593871-e6e48d00-b98f-11e8-8417-74d82a6afe66.png)
+
 By default the blockly node has a single output port, but extra outputs can be specified if required.
 
 The following animation shows how to accomplish these steps:
