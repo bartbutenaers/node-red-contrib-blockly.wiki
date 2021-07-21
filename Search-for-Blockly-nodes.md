@@ -8,7 +8,7 @@ This tutorial explains how to search for blocks containing a specified text:
 
 The following animation explains those steps:
 
-https://user-images.githubusercontent.com/14224149/125184430-f9ee3900-e21d-11eb-8ecb-6aba07ae3674.gif
+![blockly_search](https://user-images.githubusercontent.com/14224149/125184430-f9ee3900-e21d-11eb-8ecb-6aba07ae3674.gif)
 
 Remarks: 
 + All blocks that match the search criteria, will be displayed in a grey color.
