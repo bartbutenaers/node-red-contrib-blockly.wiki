@@ -13,7 +13,7 @@ Beginners  | Intermediate | Advanced |
   [Creating and Using Variables](Creating-and-using-variables)     |    [Searching or removing items in a list](Searching-or-removing-items-in-a-list)     |    [Create an (Javascript) object](Create-an-(Javascript)-object)
 [Execute actions based on conditions](Execute-actions-based-on-conditions) |  [Send message to an output](Send-message-to-an-output)  | [Object to JSON string and back-...](Object-to-JSON-string-and-back-...)
  [Show a status text on the node](Show-a-status-text-on-the-node) | [Store data in Node-Red memory](Store-data-in-Node-Red-memory)  |   [Exit blockly processing](Exit-blockly-processing)
-  [Write a text to the Node-RED log](Write-a-text-to-the-Node-RED-log) |  [Search for Blockly nodes](Search-for-Blockly-nodes) |[Add yourFavorite blocks to a backpack](Add-your-favorite-blocks-to-a-backpack)
+  [Write a text to the Node-RED log](Write-a-text-to-the-Node-RED-log) |  [Search for Blockly nodes](Search-for-Blockly-nodes) |[Add your Favorite blocks to a backpack](Add-your-favorite-blocks-to-a-backpack)
 [Create timers](Create-timers) | [Trigger a Complete node via a Done block](Trigger-a-Complete-node-via-a-Done-block) | [Use fullscreen mode](Use-fullscreen-mode) | [Customizing the toolbox](Customizing-the-toolbox)
 
 
