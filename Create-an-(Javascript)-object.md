@@ -2,6 +2,7 @@ An object is a collection of (related) information, for example a person has a n
 
 A Node-RED message is an example of such an object.
 
-The following animation shows how to create a new **_output message object_** with a '_payload_' field (with value '_myPayload_') and a '_topic_' field (with value '_myTopic_'):
+The following animation shows how to create a new **_output message object_** with a '_prop1_' property and a '_prop2_' property, each containing as content an list (i.e. an array) with integers numbers:
 
-  ![blockly_send_new](https://user-images.githubusercontent.com/14224149/44119755-6b2da702-a01a-11e8-9266-eea8b5dbbb54.gif)
+![blockly_object](https://user-images.githubusercontent.com/14224149/127052953-1459d4a8-77a7-4ae6-8951-ae0cb2b0872b.gif)
+
