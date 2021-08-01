@@ -14,6 +14,10 @@ There are also two ***Stop...*** blocks available:
 
 Both stop-blocks will be used to stop a currently active timer.  Otherwise an extra new second timer would be started, while the current active timer is still running.  This would cause indesirable effects, caused by multiple timers running in parallel (each executing their included blocks).
 
+Note that the *interval* block will ***automatically stop*** (its previous timer) when a new interval timer is started.  So no need to use a *stop interval* here, unless you want to stop an interval timer IF certain conditions are met:
+
+![automatically stop interval](https://user-images.githubusercontent.com/14224149/127762226-fa943023-5d2c-45b6-8d9f-6d6b61915018.png)
+
 Some remarks:
 + In order to be able to stop an active timer, each timer needs to have its own ***unique name***.  That is the only way to stop an active timer, by specifying the name of the timer that should be stopped!  The Stop-blocks will show a dropdown of all corresponding available timers in the workspace.
 + In the generated code, the timer instances will be stored on context memory.  This is the only way to make sure the timers can be cleared afterwards, when the next input message arrives or in the close event.
