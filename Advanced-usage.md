@@ -1,4 +1,3 @@
-Advanced 
 How to implement the shorcut JavaScript method of setting a default value to something that hasn't been set e.g
 var1 = msg.payload || 'default' type construct
 
